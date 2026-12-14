@@ -32,6 +32,8 @@ html[data-theme="light"] {
   --owl-body:#334155; --owl-ring:#f1f5f9; --owl-line:#94a3b8;
 }
 .text-on-acc { color: #0a0a0a; }
+.tile { background: rgb(var(--n900)); border: 1px solid transparent; border-radius: 1rem; }
+.tile.on { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, rgb(var(--n900))); }
 .bg-rose-600 { color: #fff; }
 #saver .text-white { color: #fff; }
 html[data-theme="light"] .text-acc, html[data-theme="light"] .sec-h { color: var(--accent); color: color-mix(in srgb, var(--accent) 52%, #000); }
@@ -81,7 +83,7 @@ input[type="range"]::-moz-range-thumb { width: 20px; height: 20px; border: 0; bo
 </head>
 <body class="text-neutral-100 font-sans min-h-screen selection:bg-blue-500/30">
 <!--ICONS-->
-<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="ic-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol><symbol id="ic-bell" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></symbol><symbol id="ic-bell-off" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M17 17H4a1 1 0 0 1-.74-1.673C4.59 13.956 6 12.499 6 8a6 6 0 0 1 .258-1.742"/><path d="m2 2 20 20"/><path d="M8.668 3.01A6 6 0 0 1 18 8c0 2.687.77 4.653 1.707 6.05"/></symbol><symbol id="ic-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="ic-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="ic-download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol><symbol id="ic-ellipsis-vertical" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1"/><circle cx="12" cy="5" r="1"/><circle cx="12" cy="19" r="1"/></symbol><symbol id="ic-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></symbol><symbol id="ic-folder" viewBox="0 0 24 24"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></symbol><symbol id="ic-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol><symbol id="ic-hourglass" viewBox="0 0 24 24"><path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"/><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/></symbol><symbol id="ic-house" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol><symbol id="ic-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol><symbol id="ic-pause" viewBox="0 0 24 24"><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></symbol><symbol id="ic-pencil" viewBox="0 0 24 24"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></symbol><symbol id="ic-play" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"/></symbol><symbol id="ic-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol><symbol id="ic-rotate-ccw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol><symbol id="ic-settings" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="ic-snooze" viewBox="0 0 24 24"><circle cx="10" cy="14.5" r="6.5"/><path d="M10 11.5v3l1.5 1.5"/><path d="M3.5 7.5 5.5 5.5"/><path d="M14 3h4l-4 4h4"/><path d="M19.5 9h2.5l-2.5 2.5H22"/></symbol><symbol id="ic-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></symbol><symbol id="ic-trash-2" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></symbol><symbol id="ic-upload" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m17 8-5-5-5 5"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/></symbol><symbol id="ic-volume-2" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol><symbol id="ic-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol></defs></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="ic-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol><symbol id="ic-bell" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></symbol><symbol id="ic-bell-off" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M17 17H4a1 1 0 0 1-.74-1.673C4.59 13.956 6 12.499 6 8a6 6 0 0 1 .258-1.742"/><path d="m2 2 20 20"/><path d="M8.668 3.01A6 6 0 0 1 18 8c0 2.687.77 4.653 1.707 6.05"/></symbol><symbol id="ic-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="ic-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol><symbol id="ic-download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol><symbol id="ic-ellipsis-vertical" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1"/><circle cx="12" cy="5" r="1"/><circle cx="12" cy="19" r="1"/></symbol><symbol id="ic-flag" viewBox="0 0 24 24"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" x2="4" y1="22" y2="15"/></symbol><symbol id="ic-folder" viewBox="0 0 24 24"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></symbol><symbol id="ic-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol><symbol id="ic-hourglass" viewBox="0 0 24 24"><path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"/><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/></symbol><symbol id="ic-house" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol><symbol id="ic-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol><symbol id="ic-pause" viewBox="0 0 24 24"><rect x="14" y="4" width="4" height="16" rx="1"/><rect x="6" y="4" width="4" height="16" rx="1"/></symbol><symbol id="ic-pencil" viewBox="0 0 24 24"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></symbol><symbol id="ic-play" viewBox="0 0 24 24"><polygon points="6 3 20 12 6 21 6 3"/></symbol><symbol id="ic-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol><symbol id="ic-rotate-ccw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol><symbol id="ic-settings" viewBox="0 0 24 24"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="ic-snooze" viewBox="0 0 24 24"><circle cx="10" cy="14.5" r="6.5"/><path d="M10 11.5v3l1.5 1.5"/><path d="M3.5 7.5 5.5 5.5"/><path d="M14 3h4l-4 4h4"/><path d="M19.5 9h2.5l-2.5 2.5H22"/></symbol><symbol id="ic-star" viewBox="0 0 24 24"><polygon points="12 2.8 14.8 8.7 21.2 9.5 16.5 13.9 17.7 20.3 12 17.2 6.3 20.3 7.5 13.9 2.8 9.5 9.2 8.7"/></symbol><symbol id="ic-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></symbol><symbol id="ic-trash-2" viewBox="0 0 24 24"><path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/><line x1="10" x2="10" y1="11" y2="17"/><line x1="14" x2="14" y1="11" y2="17"/></symbol><symbol id="ic-upload" viewBox="0 0 24 24"><path d="M12 3v12"/><path d="m17 8-5-5-5 5"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/></symbol><symbol id="ic-volume-2" viewBox="0 0 24 24"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z"/><path d="M16 9a5 5 0 0 1 0 6"/><path d="M19.364 18.364a9 9 0 0 0 0-12.728"/></symbol><symbol id="ic-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol></defs></svg>
 <!--/ICONS-->
 
 <!-- Owl symbol -->
@@ -99,7 +101,7 @@ input[type="range"]::-moz-range-thumb { width: 20px; height: 20px; border: 0; bo
 
   <header class="flex items-center justify-between px-5 py-3 border-b border-neutral-800/60 bg-neutral-950/90 backdrop-blur-md z-20" style="padding-top:max(.75rem, env(safe-area-inset-top))">
     <div class="flex items-center gap-3">
-      <img id="smallIcon" src="small-icon.png" alt="" class="w-9 h-9 rounded-md object-contain shrink-0" onerror="this.classList.add('hidden');document.getElementById('owlFallback').classList.remove('hidden')">
+      <img id="smallIcon" src="icon.png" alt="" class="w-9 h-9 rounded-md object-contain shrink-0" onerror="this.classList.add('hidden');document.getElementById('owlFallback').classList.remove('hidden')">
       <svg id="owlFallback" class="w-9 h-9 hidden shrink-0"><use href="#owl"/></svg>
       <div class="leading-tight">
         <div class="text-2xl font-bold tracking-[0.1em] text-acc">SNOWY OWL</div>
@@ -173,12 +175,10 @@ input[type="range"]::-moz-range-thumb { width: 20px; height: 20px; border: 0; bo
         <button id="timerStart" class="w-16 h-16 rounded-full bg-acc text-on-acc flex items-center justify-center text-xl shadow-lg hover:brightness-110 active:scale-95" aria-label="Start or pause"><svg class="ic ml-1" id="timerIcon"><use href="#ic-play"/></svg></button>
         <button id="timerPlus" class="w-12 h-12 rounded-full bg-neutral-800 hover:bg-neutral-700 text-neutral-300 flex items-center justify-center font-medium text-xs">+1m</button>
       </div>
-      <div class="flex flex-wrap justify-center gap-2 mt-8" id="timerPresets">
-        <button class="chip !text-sm !px-3 !py-1.5 !text-neutral-300" data-min="1">1 min</button>
-        <button class="chip !text-sm !px-3 !py-1.5 !text-neutral-300" data-min="5">5 min</button>
-        <button class="chip !text-sm !px-3 !py-1.5 !text-neutral-300" data-min="10">10 min</button>
-        <button class="chip !text-sm !px-3 !py-1.5 !text-neutral-300" data-min="15">15 min</button>
-        <button class="chip !text-sm !px-3 !py-1.5 !text-neutral-300" data-min="30">30 min</button>
+      <div class="w-full mt-8 space-y-3" id="timerPresets">
+        <div id="presetBuiltin" class="grid grid-cols-3 gap-3"></div>
+        <div class="text-xs font-semibold tracking-wider text-neutral-500 uppercase px-1 pt-2">My timers</div>
+        <div id="presetMine" class="grid grid-cols-3 gap-3"></div>
       </div>
     </section>
 
@@ -244,9 +244,9 @@ input[type="range"]::-moz-range-thumb { width: 20px; height: 20px; border: 0; bo
       <button id="resetBtn" class="row text-rose-400 text-sm">Reset all settings and data</button>
     </div>
     <div class="px-6 py-8 text-center">
-      <img src="small-icon.png" alt="" class="w-14 h-14 mx-auto mb-2 object-contain" onerror="this.classList.add('hidden');this.nextElementSibling.classList.remove('hidden')">
+      <img src="icon.png" alt="" class="w-14 h-14 mx-auto mb-2 object-contain" onerror="this.classList.add('hidden');this.nextElementSibling.classList.remove('hidden')">
       <svg class="w-14 h-14 mx-auto mb-2 hidden"><use href="#owl"/></svg>
-      <div class="text-xs text-neutral-500 font-mono">SNOWY OWL Alarm Clock · v3.2</div>
+      <div class="text-xs text-neutral-500 font-mono">SNOWY OWL Alarm Clock · v3.3</div>
     </div>
   </div>
 </section>
@@ -322,6 +322,24 @@ input[type="range"]::-moz-range-thumb { width: 20px; height: 20px; border: 0; bo
     <div class="flex gap-3">
       <button id="tCancel" class="flex-1 py-3 rounded-full bg-neutral-800 text-sm font-medium">Cancel</button>
       <button id="tSave" class="flex-1 py-3 rounded-full bg-acc text-on-acc text-sm font-semibold">Set</button>
+    </div>
+  </div>
+</div>
+
+<!-- Save / edit a personal timer -->
+<div id="presetSheet" class="hidden fixed inset-0 z-50 bg-black/70 flex items-center justify-center" style="padding:max(1rem,env(safe-area-inset-top)) 1rem max(1rem,env(safe-area-inset-bottom))">
+  <div class="w-full max-w-md bg-neutral-900 rounded-3xl p-5 space-y-4 border border-neutral-800 max-h-full overflow-y-auto">
+    <h3 id="presetTitle" class="text-lg font-medium">New timer</h3>
+    <input id="pName" type="text" maxlength="20" placeholder="Name (for example Tea)" class="w-full bg-neutral-950 rounded-xl px-4 py-3 text-white placeholder-neutral-500 outline-none focus:ring-2 focus:ring-[var(--accent)]">
+    <div class="flex items-center justify-center gap-2 text-neutral-400">
+      <label class="text-center text-xs">h<input id="pH" type="number" min="0" max="99" inputmode="numeric" class="block w-20 text-center text-3xl bg-neutral-950 rounded-xl py-3 text-white outline-none focus:ring-2 focus:ring-[var(--accent)]"></label>:
+      <label class="text-center text-xs">m<input id="pM" type="number" min="0" max="59" inputmode="numeric" class="block w-20 text-center text-3xl bg-neutral-950 rounded-xl py-3 text-white outline-none focus:ring-2 focus:ring-[var(--accent)]"></label>:
+      <label class="text-center text-xs">s<input id="pS" type="number" min="0" max="59" inputmode="numeric" class="block w-20 text-center text-3xl bg-neutral-950 rounded-xl py-3 text-white outline-none focus:ring-2 focus:ring-[var(--accent)]"></label>
+    </div>
+    <div class="flex gap-3">
+      <button id="pDelete" class="hidden w-12 h-12 shrink-0 rounded-full bg-neutral-800 text-rose-400 flex items-center justify-center" aria-label="Delete timer"><svg class="ic"><use href="#ic-trash-2"/></svg></button>
+      <button id="pCancel" class="flex-1 py-3 rounded-full bg-neutral-800 text-sm font-medium">Cancel</button>
+      <button id="pSave" class="flex-1 py-3 rounded-full bg-acc text-on-acc text-sm font-semibold">Save</button>
     </div>
   </div>
 </div>
@@ -419,6 +437,11 @@ let groups = []; // { id, name, enabled, pausedUntil, collapsed }
 let worldClocks = [];
 let snoozed = [];
 let timer = { total: 300000, remaining: 300000, endAt: null };
+let timerPresets = []; // personal timers: { id, name, ms }
+function normPresets(l) {
+  return (Array.isArray(l) ? l : []).filter(p => p && Number.isFinite(p.ms) && p.ms >= 1000 && p.ms <= 99 * 3600000)
+    .map((p, i) => ({ id: p.id || Date.now() + i, name: String(p.name || 'My timer').slice(0, 20), ms: Math.round(p.ms / 1000) * 1000 })).slice(0, 12);
+}
 let lastFired = {};
 try { lastFired = JSON.parse(sessionStorage.getItem('so_last') || '{}'); } catch (e) {}
 
@@ -527,7 +550,7 @@ function normWorld(list) {
     .map((w, i) => ({ id: w.id || Date.now() + i, city: w.city.slice(0, 40), tz: w.tz })).slice(0, 30);
 }
 function save() {
-  try { localStorage.setItem(KEY, JSON.stringify({ settings: S, alarms, groups, worldClocks, snoozed, timer })); } catch (e) {}
+  try { localStorage.setItem(KEY, JSON.stringify({ settings: S, alarms, groups, worldClocks, snoozed, timer, timerPresets })); } catch (e) {}
   scheduleSync();
 }
 function load() {
@@ -538,6 +561,7 @@ function load() {
       S = sanitizeSettings(d.settings);
       alarms = (d.alarms || []).map(normAlarm);
       worldClocks = normWorld(d.worldClocks);
+      timerPresets = normPresets(d.timerPresets);
       groups = normGroups(d.groups); fixGroupRefs();
       snoozed = Array.isArray(d.snoozed) ? d.snoozed.filter(x => x && x.at && x.id) : [];
       if (d.timer && typeof d.timer.total === 'number') timer = { total: d.timer.total, remaining: d.timer.remaining, endAt: d.timer.endAt || null };
@@ -1037,6 +1061,20 @@ function renderTimer() {
   setIc('timerIcon', running ? 'pause' : 'play', running ? '' : 'ml-1');
   $('timerSub').textContent = running ? 'Running' : (rem === timer.total ? 'Tap to set' : 'Paused');
   $('timerPresets').classList.toggle('opacity-40', running);
+  const k = timer.total + '|' + JSON.stringify(timerPresets);
+  if (k !== presetKey) { presetKey = k; renderPresets(); }
+}
+let presetKey = '';
+const hmsText = ms => { const t = Math.round(ms / 1000); return pad(Math.floor(t / 3600)) + ':' + pad(Math.floor(t % 3600 / 60)) + ':' + pad(t % 60); };
+function tileHtml(ms, name, icon, id) {
+  const on = ms === timer.total;
+  return `<div class="relative"><button data-ms="${ms}" class="tile ${on ? 'on' : ''} w-full py-4 px-1 flex flex-col items-center gap-1"><svg class="ic text-xl ${on ? 'text-acc' : 'text-neutral-400'}"><use href="#ic-${icon}"/></svg><span class="text-base truncate max-w-full ${on ? 'text-acc' : 'text-neutral-100'}">${esc(name)}</span><span class="text-sm ${on ? 'text-acc' : 'text-neutral-400'}">${hmsText(ms)}</span></button>` +
+    (id ? `<button data-editpreset="${id}" class="absolute top-1 right-1 w-8 h-8 rounded-full flex items-center justify-center text-neutral-500 hover:text-white" aria-label="Edit ${esc(name)}"><svg class="ic text-xs"><use href="#ic-pencil"/></svg></button>` : '') + '</div>';
+}
+function renderPresets() {
+  $('presetBuiltin').innerHTML = [1, 5, 10, 15, 20, 30].map(m => tileHtml(m * 60000, 'Timer', 'hourglass', null)).join('');
+  $('presetMine').innerHTML = timerPresets.map(p => tileHtml(p.ms, p.name, 'star', p.id)).join('') +
+    (timerPresets.length < 12 ? '<button data-addpreset class="tile border-dashed !border-neutral-700 py-4 px-1 flex flex-col items-center justify-center gap-1 text-neutral-400"><svg class="ic text-xl"><use href="#ic-plus"/></svg><span class="text-sm">New timer</span></button>' : '');
 }
 $('timerStart').onclick = () => {
   ensureCtx();
@@ -1046,10 +1084,38 @@ $('timerStart').onclick = () => {
 };
 $('timerReset').onclick = () => { timer.endAt = null; timer.remaining = timer.total; save(); renderTimer(); };
 $('timerPlus').onclick = () => { timer.total += 60000; if (timer.endAt) timer.endAt += 60000; else timer.remaining += 60000; save(); renderTimer(); };
+let presetEditing = null; // id of the personal timer being edited, or null for a new one
+function openPreset(id) {
+  const p = id ? timerPresets.find(x => String(x.id) === String(id)) : null;
+  presetEditing = p ? p.id : null;
+  const ms = p ? p.ms : timer.total, t = Math.round(ms / 1000);
+  $('presetTitle').textContent = p ? 'Edit timer' : 'New timer';
+  $('pName').value = p ? p.name : '';
+  $('pH').value = Math.floor(t / 3600); $('pM').value = Math.floor(t % 3600 / 60); $('pS').value = t % 60;
+  $('pDelete').classList.toggle('hidden', !p);
+  $('presetSheet').classList.remove('hidden');
+}
 $('timerPresets').addEventListener('click', e => {
-  const b = e.target.closest('[data-min]'); if (!b || timer.endAt) return;
-  timer.total = timer.remaining = +b.dataset.min * 60000; save(); renderTimer();
+  const ed = e.target.closest('[data-editpreset]'); if (ed) { openPreset(ed.dataset.editpreset); return; }
+  if (e.target.closest('[data-addpreset]')) { openPreset(null); return; }
+  const b = e.target.closest('[data-ms]'); if (!b || timer.endAt) return;
+  timer.total = timer.remaining = +b.dataset.ms; save(); renderTimer();
 });
+$('pCancel').onclick = () => $('presetSheet').classList.add('hidden');
+$('pSave').onclick = () => {
+  const n = id => Math.min(99, Math.max(0, parseInt($(id).value, 10) || 0));
+  const ms = (n('pH') * 3600 + Math.min(59, n('pM')) * 60 + Math.min(59, n('pS'))) * 1000;
+  if (ms <= 0) { toast('Enter a time above zero'); return; }
+  const name = $('pName').value.trim().slice(0, 20) || 'My timer';
+  const p = presetEditing ? timerPresets.find(x => x.id === presetEditing) : null;
+  if (p) { p.name = name; p.ms = ms; }
+  else { if (timerPresets.length >= 12) { toast('You can keep up to 12 timers'); return; } timerPresets.push({ id: Date.now(), name, ms }); }
+  save(); renderTimer(); $('presetSheet').classList.add('hidden');
+};
+$('pDelete').onclick = () => {
+  timerPresets = timerPresets.filter(x => x.id !== presetEditing);
+  save(); renderTimer(); $('presetSheet').classList.add('hidden');
+};
 $('timerFace').onclick = () => {
   if (timer.endAt) return;
   const s = Math.round(timer.total / 1000);
@@ -1282,7 +1348,7 @@ async function saveText(name, text, mime) {
 }
 function exportBackup() {
   saveText(`snowy_owl_backup_${new Date().toISOString().slice(0, 10)}.json`,
-    JSON.stringify({ app: 'snowy-owl', settings: S, alarms, groups, worldClocks, exportedAt: new Date().toISOString() }, null, 2), 'application/json');
+    JSON.stringify({ app: 'snowy-owl', settings: S, alarms, groups, worldClocks, timerPresets, exportedAt: new Date().toISOString() }, null, 2), 'application/json');
 }
 $('exportBtn').onclick = exportBackup;
 $('menuExport').onclick = () => { $('overflowMenu').classList.add('hidden'); exportBackup(); };
@@ -1298,6 +1364,7 @@ $('importFile').addEventListener('change', e => {
       S = sanitizeSettings(d.settings);
       if (Array.isArray(d.alarms)) alarms = d.alarms.slice(0, 100).map(normAlarm);
       if (Array.isArray(d.worldClocks)) worldClocks = normWorld(d.worldClocks);
+      if (Array.isArray(d.timerPresets)) timerPresets = normPresets(d.timerPresets);
       groups = normGroups(d.groups); fixGroupRefs();
       snoozed = []; fixNids(); reconcile(); save(); applyAccent(); applyTheme(); refreshSettings(); renderAlarms(); renderWorld(); toast('Backup restored');
     } catch (err) { toast('That file is not a valid backup'); }
@@ -1505,6 +1572,7 @@ function handleBack() {
   if (!$('groupSheet').classList.contains('hidden')) { closeGroupSheet(); return true; }
   if (!$('pauseSheet').classList.contains('hidden')) { closePause(); return true; }
   if (!$('alarmSheet').classList.contains('hidden')) { closeAlarmSheet(); return true; }
+  if (!$('presetSheet').classList.contains('hidden')) { $('presetSheet').classList.add('hidden'); return true; }
   if (!$('timerSheet').classList.contains('hidden')) { $('timerSheet').classList.add('hidden'); return true; }
   if (saverOpen) { closeSaver(); return true; }
   if (!$('settingsView').classList.contains('hidden')) { $('settingsView').classList.add('hidden'); renderAlarms(); return true; }

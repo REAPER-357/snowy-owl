@@ -61,6 +61,11 @@ missing). The large picture at the top of Settings is `www/icon.png` (your emble
 your own PNG, then run `npm run android:sync`. If the file is missing the emblem is simply hidden. It is separate from
 `assets/icon.png`, which `npm run icons` uses for the launcher icon.
 
+## Timer presets
+The Timer tab shows tiles like the system clock: 1, 5, 10, 15, 20 and 30 minute presets, then **My timers**. Tap **New timer** to save
+a name and a length (it starts with the current timer's length), tap the pencil on one of yours to edit or delete it. Up to 12 are kept,
+and they are included in Export / Import backups.
+
 ## Backup, sharing and Google Sheets
 - **Export** opens Android's "save as" screen, so you choose where the `.json` backup goes (Downloads, Drive...). **Import** reads it back.
 - **Share alarms** sends your alarms through the share sheet as tab-separated rows. Paste them into a Google Sheet and each value
